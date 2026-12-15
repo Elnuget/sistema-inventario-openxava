@@ -1,0 +1,11 @@
+target/
+*.log
+cp.txt
+run_args.txt
+data/
+sistema-inventario-openxava-db*
+.classpath
+.project
+.settings/
+.idea/
+*.iml
