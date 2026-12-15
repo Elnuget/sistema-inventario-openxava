@@ -9,3 +9,5 @@ sistema-inventario-openxava-db*
 .settings/
 .idea/
 *.iml
+
+temp/
